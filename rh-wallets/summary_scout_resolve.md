@@ -1,16 +1,16 @@
 # Scout TG trunc resolve summary
 
-- Updated (UTC): 2026-11-26T10:01:45.328785+00:00
-- Unique pairs: **3420/3758** (91.0%)
-- Trunc rows still unresolved: **686**
-- Methods: pair_cache=0 token_scoped=0 multi_union=0 mega=0 global=0 two_hit=0
-- Blockscout: tokens_fetched=2 nonempty=2 api_fail=0 gmgn_calls=0
-- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=139 multi_match=0 no_match=199
+- Updated (UTC): 2026-11-30T02:00:38.255893+00:00
+- Unique pairs: **3423/3758** (91.1%)
+- Trunc rows still unresolved: **678**
+- Methods: pair_cache=5 token_scoped=0 multi_union=0 mega=0 global=3 two_hit=0
+- Blockscout: tokens_fetched=1 nonempty=1 api_fail=0 gmgn_calls=0
+- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=136 multi_match=0 no_match=199
 
 ## Top unresolved blockers
 
 - `no_match`: 199
-- `api_fail`: 139
+- `api_fail`: 136
 
 
 ## Hard ceiling / plateau

@@ -1,11 +1,11 @@
 # Scout TG wallet ranking
 
-- Updated (UTC): 2026-11-26T10:01:46.303199+00:00
-- Ranked wallets: **3420**
+- Updated (UTC): 2026-11-30T02:00:39.279759+00:00
+- Ranked wallets: **3423**
 - Portfolio vetted this run: **0** (cap=0)
 - GMGN calls: **0** err=None
 - FOMO overlaps: **0**
-- Merged to main watch: **3420**
+- Merged to main watch: **3423**
 
 ## Top by scout_rank_score
 

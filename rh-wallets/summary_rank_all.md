@@ -1,12 +1,12 @@
 # All-wallet ranking (scout_tg seed benchmark)
 
-- Updated (UTC): 2026-11-26T10:01:50.316163+00:00
-- Ranked wallets: **4029**
-- Seed (scout_tg resolved): **3420** (elite=1505)
-- Token graph size: **2455**
-- FOMO overlaps: **84**
-- Promoted tags (rank_s/rank_a): **3331**
-- Tiers: S=**2759** A=**572** B=**351** C=**347**
+- Updated (UTC): 2026-11-30T02:00:43.419083+00:00
+- Ranked wallets: **4069**
+- Seed (scout_tg resolved): **3423** (elite=1505)
+- Token graph size: **2460**
+- FOMO overlaps: **121**
+- Promoted tags (rank_s/rank_a): **3334**
+- Tiers: S=**2759** A=**575** B=**352** C=**383**
 
 ## Top 40 by rank_score
 
@@ -91,12 +91,13 @@
 - `0x536f36d8d80e50470a88b73b99db9a5dc67c9784` score=11.54 elite=0 affE=1 rp=None wr=None
 - `0x05990ad252ff8eea290b864213e9711c3d065b0c` score=11.5 elite=0 affE=1 rp=None wr=None
 - `0x44203c507f43079a9e62eabf341830acda9dacd6` score=11.4 elite=0 affE=1 rp=None wr=None
-- `0x3b2305cfa99106fa90a87b55d4d8e493a03eed19` score=11.1 elite=0 affE=1 rp=None wr=None
+- `0x3b2305cfa99106fa90a87b55d4d8e493a03eed19` score=11.25 elite=0 affE=1 rp=None wr=None
 - `0x356339d1f7641ad5fce79e51e8e7565150a1a86b` score=10.9 elite=0 affE=1 rp=None wr=None
 - `0x5825194cdb2d29326f47c957c5d14c2e1136f9b8` score=10.9 elite=0 affE=1 rp=None wr=None
 - `0x85a3d3379b76b6e3e8b4ab6f8c163c294d1f7ff8` score=10.9 elite=0 affE=1 rp=None wr=None
 - `0x92f31b55f280c4293e4c382f66c607be14e30ada` score=10.9 elite=0 affE=1 rp=None wr=None
 - `0x005c8e7c1fd9fa3d6f4eca270b9d29794e9b1099` score=10.84 elite=0 affE=1 rp=None wr=None
+- `0x3348e3fa2935fa2caacd926d6e4621b8d07aeee2` score=10.832 elite=0 affE=0 rp=None wr=None
 - `0x5711328d6ad4c27d320e0be0109e9c003ef0548f` score=10.82 elite=0 affE=1 rp=None wr=None
 - `0xb3a97cb86adaf0ec619c7ec58ce06a6a63d72862` score=10.8 elite=0 affE=1 rp=None wr=None
 - `0xcc14f6857b1ebf01ec95bc7f377e58f866c3dd99` score=10.8 elite=0 affE=1 rp=None wr=None
@@ -107,4 +108,3 @@
 - `0x0940a9b85939f3c427d0186422824b6974d708f2` score=10.75 elite=0 affE=1 rp=None wr=None
 - `0x69e5ad0ddadfd4c5b8d18ea7ae537740fc54fd8a` score=10.75 elite=0 affE=1 rp=None wr=None
 - `0x733c3320dcf0467f3e929e5508f54c2f60d54749` score=10.75 elite=0 affE=1 rp=None wr=None
-- `0x32f1f3d9131977fc82942ae8c973e063201f7215` score=10.7 elite=0 affE=1 rp=None wr=None
