@@ -1,16 +1,16 @@
 # Scout TG trunc resolve summary
 
-- Updated (UTC): 2026-11-30T10:00:43.385846+00:00
-- Unique pairs: **3425/3758** (91.1%)
-- Trunc rows still unresolved: **664**
-- Methods: pair_cache=12 token_scoped=1 multi_union=0 mega=1 global=0 two_hit=0
+- Updated (UTC): 2026-12-03T02:00:36.269178+00:00
+- Unique pairs: **3426/3758** (91.2%)
+- Trunc rows still unresolved: **663**
+- Methods: pair_cache=0 token_scoped=0 multi_union=0 mega=0 global=1 two_hit=0
 - Blockscout: tokens_fetched=1 nonempty=1 api_fail=0 gmgn_calls=0
-- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=136 multi_match=0 no_match=197
+- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=135 multi_match=0 no_match=197
 
 ## Top unresolved blockers
 
 - `no_match`: 197
-- `api_fail`: 136
+- `api_fail`: 135
 
 
 ## Hard ceiling / plateau
@@ -58,7 +58,7 @@
 - `0x1b7c|647f` reason=api_fail tokens=1 union=0 tier=elite
 - `0x1c63|3bff` reason=api_fail tokens=1 union=0 tier=elite
 - `0x1cd7|9573` reason=no_match tokens=1 union=155 tier=good
-- `0x1cf4|66c5` reason=api_fail tokens=1 union=0 tier=elite
 - `0x1d70|028d` reason=api_fail tokens=1 union=0 tier=good
 - `0x1d99|0161` reason=no_match tokens=5 union=1613 tier=elite
 - `0x1ec8|4cda` reason=api_fail tokens=1 union=0 tier=good
+- `0x1f28|2771` reason=api_fail tokens=1 union=0 tier=good
