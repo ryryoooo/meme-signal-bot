@@ -1,21 +1,21 @@
 # Scout TG trunc resolve summary
 
-- Updated (UTC): 2026-12-03T02:00:36.269178+00:00
-- Unique pairs: **3426/3758** (91.2%)
-- Trunc rows still unresolved: **663**
-- Methods: pair_cache=0 token_scoped=0 multi_union=0 mega=0 global=1 two_hit=0
-- Blockscout: tokens_fetched=1 nonempty=1 api_fail=0 gmgn_calls=0
-- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=135 multi_match=0 no_match=197
+- Updated (UTC): 2026-12-04T03:02:10.755470+00:00
+- Unique pairs: **3427/3758** (91.2%)
+- Trunc rows still unresolved: **658**
+- Methods: pair_cache=4 token_scoped=0 multi_union=0 mega=1 global=0 two_hit=0
+- Blockscout: tokens_fetched=2 nonempty=2 api_fail=0 gmgn_calls=0
+- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=135 multi_match=0 no_match=196
 
 ## Top unresolved blockers
 
-- `no_match`: 197
+- `no_match`: 196
 - `api_fail`: 135
 
 
 ## Hard ceiling / plateau
 
-- no_match total: **197** (huge_pool≥1000 true-dead≈39, mid<500 still deepenable≈125)
+- no_match total: **196** (huge_pool≥1000 true-dead≈38, mid<500 still deepenable≈125)
 - neighbor_ca hits this run: **0**
 - Cross-pool mega-union miss on all current no_match ⇒ trunc never appears in any cached BS/GT pool.
 - Ceiling: keep chunked BS redeepen for mid pools; huge_pool no_match needs new TG CA association or alternate indexer — do not burn GMGN traders here.
