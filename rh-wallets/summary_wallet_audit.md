@@ -1,8 +1,8 @@
 # RH Wallet Audit（品質分類）
 
-- Updated: **2026-12-04T13:27:32.633634+00:00** (UTC) / JST+9
+- Updated: **2026-12-05T08:03:11.085227+00:00** (UTC) / JST+9
 - Watch: `/home/runner/work/meme-signal-bot/meme-signal-bot/rh-wallets/wallets.jsonl` · total **3833**
-- Elapsed: **0.3s** · tagged_rows=3466 · RPC=False
+- Elapsed: **0.2s** · tagged_rows=0 · RPC=False
 
 ## Counts
 
