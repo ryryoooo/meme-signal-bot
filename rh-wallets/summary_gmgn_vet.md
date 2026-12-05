@@ -1,9 +1,10 @@
 # GMGN throttled vet
 
-- Updated: **2026-12-04T22:40:36.176500+00:00**
+- Updated: **2026-12-05T08:14:56.326023+00:00**
 - Period: **30d**
-- Calls: **1** vetted_ok: **0** wr_gained: **0** err: `rate_limited`
+- Calls: **2** vetted_ok: **1** wr_gained: **1** err: `rate_limited`
 - Cap/sleep: 5/20.0s priority=elite
 - Remaining candidates (approx): 3422
 
 ## This run
+- `0x6078ee8a…` wr=0.23484848484848486 n=677 rp=-3070.3259347403564
