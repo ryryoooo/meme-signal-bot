@@ -1,7 +1,7 @@
 # On-chain wallet collect summary
 
-- JST: 2026-12-07T15:16:11.791091+09:00
-- UTC: 2026-12-07T06:16:11.791091+00:00
+- JST: 2026-12-07T21:16:13.072728+09:00
+- UTC: 2026-12-07T12:16:13.072728+00:00
 - Keeper floors: Arc=0.01 RH_onchain=500.0
 
 ## Arc
@@ -21,18 +21,18 @@
 ## Robinhood
 
 - **ok**: True
-- **watchlist_n**: 3801
-- **onchain_n**: 54337
+- **watchlist_n**: 3814
+- **onchain_n**: 54355
 - **added**: 0
 - **touched**: 0
 - **merge_to_watch**: False
 - **xfers_scanned**: 300
 - **addrs_scanned**: 150
-- **etherscan_xfers**: 719
-- notes: Blockscout /api etherscan-compat reachable; tokentx 0x5fc5360d http=429; tokentx 0xf177d86a http=429; tokentx 0xce24439f http=429; tokentx 0xeeca2e7d http=429; watch_merge=off (wallets_onchain only; set RH_ONCHAIN_MERGE_TO_WATCH=1 after vet)
+- **etherscan_xfers**: 619
+- notes: Blockscout /api etherscan-compat reachable; tokentx 0x5fc5360d http=500; tokentx 0xf177d86a http=429; tokentx 0xce24439f http=429; tokentx 0xeeca2e7d http=429; watch_merge=off (wallets_onchain only; set RH_ONCHAIN_MERGE_TO_WATCH=1 after vet)
 
-- file wallets.jsonl rows: **3801**
-- file wallets_onchain.jsonl rows: **54337**
+- file wallets.jsonl rows: **3814**
+- file wallets_onchain.jsonl rows: **54355**
 
 ## Credit policy
 
