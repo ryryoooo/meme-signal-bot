@@ -1,6 +1,6 @@
 # Scout TG wallet ranking
 
-- Updated (UTC): 2026-12-07T10:02:13.256207+00:00
+- Updated (UTC): 2026-12-10T02:00:39.836238+00:00
 - Ranked wallets: **3430**
 - Portfolio vetted this run: **0** (cap=0)
 - GMGN calls: **0** err=None
