@@ -1,6 +1,6 @@
 # Scout TG trunc resolve summary
 
-- Updated (UTC): 2026-12-10T02:00:38.644217+00:00
+- Updated (UTC): 2026-12-10T16:02:14.042601+00:00
 - Unique pairs: **3430/3758** (91.3%)
 - Trunc rows still unresolved: **650**
 - Methods: pair_cache=0 token_scoped=0 multi_union=0 mega=0 global=0 two_hit=0
