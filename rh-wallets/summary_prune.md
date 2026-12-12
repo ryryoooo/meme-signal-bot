@@ -1,4 +1,4 @@
-# Watchlist prune (2026-12-11T07:29:36.278243+00:00)
+# Watchlist prune (2026-12-12T07:26:44.876874+00:00)
 
 - Watch: `rh-wallets/wallets.jsonl`
 - Before: **3765** (+0 promote-missing)
