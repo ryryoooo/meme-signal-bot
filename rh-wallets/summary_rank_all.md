@@ -1,12 +1,12 @@
 # All-wallet ranking (scout_tg seed benchmark)
 
-- Updated (UTC): 2026-12-14T02:01:10.047720+00:00
-- Ranked wallets: **4075**
+- Updated (UTC): 2026-12-14T16:01:27.729014+00:00
+- Ranked wallets: **4072**
 - Seed (scout_tg resolved): **3432** (elite=1507)
 - Token graph size: **2460**
-- FOMO overlaps: **119**
+- FOMO overlaps: **116**
 - Promoted tags (rank_s/rank_a): **3343**
-- Tiers: S=**2769** A=**574** B=**350** C=**382**
+- Tiers: S=**2769** A=**574** B=**350** C=**379**
 
 ## Top 40 by rank_score
 
