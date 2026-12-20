@@ -1,8 +1,8 @@
 # RH wallets
 
-- Updated JST: 2026-12-20T05:41:23.714797+09:00
+- Updated JST: 2026-12-20T11:45:55.338386+09:00
 - Watchlist wallets.jsonl: **3783**
-- On-chain wallets_onchain.jsonl: **57369**
+- On-chain wallets_onchain.jsonl: **57392**
 - New on-chain merges this run: **0** (touched existing: 0)
 - Merge-to-watch: **False** (floor=500.0)
 - Source: Robinhood Blockscout `https://robinhoodchain.blockscout.com/api/v2` (+ etherscan-compat if allowed)
