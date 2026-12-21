@@ -1,7 +1,7 @@
 # On-chain wallet collect summary
 
-- JST: 2026-12-21T12:01:31.494382+09:00
-- UTC: 2026-12-21T03:01:31.494382+00:00
+- JST: 2026-12-21T22:46:37.559819+09:00
+- UTC: 2026-12-21T13:46:37.559819+00:00
 - Keeper floors: Arc=0.01 RH_onchain=500.0
 
 ## Arc
@@ -21,8 +21,8 @@
 ## Robinhood
 
 - **ok**: True
-- **watchlist_n**: 3783
-- **onchain_n**: 57515
+- **watchlist_n**: 3836
+- **onchain_n**: 57551
 - **added**: 0
 - **touched**: 0
 - **merge_to_watch**: False
@@ -31,8 +31,8 @@
 - **etherscan_xfers**: 719
 - notes: Blockscout /api etherscan-compat reachable; tokentx 0xf177d86a http=429; tokentx 0x5fc5360d http=429; tokentx 0xce24439f http=429; tokentx 0x00000000 http=429; watch_merge=off (wallets_onchain only; set RH_ONCHAIN_MERGE_TO_WATCH=1 after vet)
 
-- file wallets.jsonl rows: **3783**
-- file wallets_onchain.jsonl rows: **57515**
+- file wallets.jsonl rows: **3836**
+- file wallets_onchain.jsonl rows: **57551**
 
 ## Credit policy
 
