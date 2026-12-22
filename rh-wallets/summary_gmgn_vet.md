@@ -1,6 +1,6 @@
 # GMGN throttled vet
 
-- Updated: **2026-12-22T10:39:49.238999+00:00**
+- Updated: **2026-12-22T19:34:16.720499+00:00**
 - Period: **30d**
 - Calls: **5** vetted_ok: **5** wr_gained: **0** err: `None`
 - Cap/sleep: 5/20.0s priority=elite
