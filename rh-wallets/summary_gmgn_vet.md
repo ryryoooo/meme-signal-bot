@@ -1,14 +1,9 @@
 # GMGN throttled vet
 
-- Updated: **2026-12-21T21:15:06.914366+00:00**
+- Updated: **2026-12-22T02:48:46.654792+00:00**
 - Period: **30d**
-- Calls: **5** vetted_ok: **5** wr_gained: **2** err: `None`
+- Calls: **1** vetted_ok: **0** wr_gained: **0** err: `rate_limited`
 - Cap/sleep: 5/20.0s priority=elite
-- Remaining candidates (approx): 3428
+- Remaining candidates (approx): 3423
 
 ## This run
-- `0x2fd1887e…` wr=0.5 n=4 rp=31.81493480036639
-- `0xd1794ddf…` wr=0.75 n=None rp=0.0
-- `0x72a35a3b…` wr=0.0 n=None rp=0.0
-- `0xd997ed25…` wr=0.8095238095238095 n=None rp=0.0
-- `0x0ee15936…` wr=0.6923076923076923 n=None rp=0.0
