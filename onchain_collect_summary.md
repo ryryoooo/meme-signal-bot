@@ -1,7 +1,7 @@
 # On-chain wallet collect summary
 
-- JST: 2026-12-22T13:47:36.213908+09:00
-- UTC: 2026-12-22T04:47:36.213908+00:00
+- JST: 2026-12-22T22:09:25.936027+09:00
+- UTC: 2026-12-22T13:09:25.936027+00:00
 - Keeper floors: Arc=0.01 RH_onchain=500.0
 
 ## Arc
@@ -22,17 +22,17 @@
 
 - **ok**: True
 - **watchlist_n**: 3836
-- **onchain_n**: 57637
+- **onchain_n**: 57700
 - **added**: 0
 - **touched**: 0
 - **merge_to_watch**: False
 - **xfers_scanned**: 300
 - **addrs_scanned**: 150
 - **etherscan_xfers**: 719
-- notes: Blockscout /api etherscan-compat reachable; tokentx 0xf177d86a http=429; tokentx 0x5fc5360d http=429; tokentx 0xce24439f http=429; tokentx 0x00000000 http=429; watch_merge=off (wallets_onchain only; set RH_ONCHAIN_MERGE_TO_WATCH=1 after vet)
+- notes: Blockscout /api etherscan-compat reachable; tokentx 0x5fc5360d http=429; tokentx 0xf177d86a http=429; tokentx 0xce24439f http=429; tokentx 0x00000000 http=429; watch_merge=off (wallets_onchain only; set RH_ONCHAIN_MERGE_TO_WATCH=1 after vet)
 
 - file wallets.jsonl rows: **3836**
-- file wallets_onchain.jsonl rows: **57637**
+- file wallets_onchain.jsonl rows: **57700**
 
 ## Credit policy
 
