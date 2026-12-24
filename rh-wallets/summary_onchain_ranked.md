@@ -1,10 +1,10 @@
 # On-chain expand from ranked S/A seeds
 
-- Updated (UTC): 2026-12-21T08:03:04.128911+00:00
+- Updated (UTC): 2026-12-24T08:01:51.234189+00:00
 - Seeds used: **25** (tiers=['A', 'S'])
 - Tokens scanned: **30**
-- Co-buyer candidates: **1183**
-- Added to onchain file: +**1** (file n=57515)
+- Co-buyer candidates: **1178**
+- Added to onchain file: +**2** (file n=58004)
 - Merged to watch: **0** (ONCHAIN_MERGE_WATCH=0)
 - Min co-seed tokens: 2
 - Blockers: none

@@ -1,12 +1,12 @@
 # All-wallet ranking (scout_tg seed benchmark)
 
-- Updated (UTC): 2026-12-21T08:02:07.548986+00:00
-- Ranked wallets: **4102**
-- Seed (scout_tg resolved): **3435** (elite=1507)
+- Updated (UTC): 2026-12-24T08:00:56.252227+00:00
+- Ranked wallets: **4105**
+- Seed (scout_tg resolved): **3438** (elite=1510)
 - Token graph size: **2460**
 - FOMO overlaps: **143**
-- Promoted tags (rank_s/rank_a): **3346**
-- Tiers: S=**2772** A=**574** B=**350** C=**406**
+- Promoted tags (rank_s/rank_a): **3349**
+- Tiers: S=**2774** A=**575** B=**350** C=**406**
 
 ## Top 40 by rank_score
 
@@ -84,6 +84,7 @@
 ## Tier A
 
 - `0xb89007a0908d4bcac0926425266b23d0dc3f0cda` score=12.8 elite=0 affE=1 rp=None wr=None
+- `0xba80e79becd1899b1c0dd4f40d07cddd29c6f814` score=12.53 elite=0 affE=1 rp=None wr=None
 - `0xf10fc94e0710d19e434f0f809f4e6b0f413852c3` score=12.35 elite=0 affE=1 rp=None wr=None
 - `0x95721483769958eeba65ae6818d7dbc60abbe6d5` score=12.25 elite=0 affE=1 rp=None wr=None
 - `0xacd18bc98b792ec6dacdc2f03c3a0738cc0dc9a7` score=12.25 elite=0 affE=1 rp=None wr=None
@@ -107,4 +108,3 @@
 - `0x0940a9b85939f3c427d0186422824b6974d708f2` score=10.75 elite=0 affE=1 rp=None wr=None
 - `0x69e5ad0ddadfd4c5b8d18ea7ae537740fc54fd8a` score=10.75 elite=0 affE=1 rp=None wr=None
 - `0x733c3320dcf0467f3e929e5508f54c2f60d54749` score=10.75 elite=0 affE=1 rp=None wr=None
-- `0x32f1f3d9131977fc82942ae8c973e063201f7215` score=10.7 elite=0 affE=1 rp=None wr=None
