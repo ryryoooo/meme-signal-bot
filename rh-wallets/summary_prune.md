@@ -1,8 +1,8 @@
-# Watchlist prune (2026-12-23T20:28:31.777095+00:00)
+# Watchlist prune (2026-12-24T20:29:38.461615+00:00)
 
 - Watch: `rh-wallets/wallets.jsonl`
-- Before: **3836** (+0 promote-missing)
-- After: **3836**
+- Before: **3839** (+0 promote-missing)
+- After: **3839**
 - Mode: `demote` dry_run=False
 - Demoted: **0** · Removed: **0** · Flagged: **0**
 - Pruned list: `/home/runner/work/meme-signal-bot/meme-signal-bot/rh-wallets/raw/pruned_wallets.jsonl`
