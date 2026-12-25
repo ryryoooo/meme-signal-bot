@@ -1,8 +1,8 @@
 # RH Wallet Audit（品質分類）
 
-- Updated: **2026-12-24T18:57:31.118911+00:00** (UTC) / JST+9
+- Updated: **2026-12-25T06:28:25.258872+00:00** (UTC) / JST+9
 - Watch: `/home/runner/work/meme-signal-bot/meme-signal-bot/rh-wallets/wallets.jsonl` · total **3839**
-- Elapsed: **0.3s** · tagged_rows=3438 · RPC=False
+- Elapsed: **0.4s** · tagged_rows=2 · RPC=False
 
 ## Counts
 
@@ -15,8 +15,8 @@
 
 ## Data coverage（どの指標か明示）
 
-- `win_rate` filled: **263/3839** (6.9%)
-- `realized_pnl*` filled: **406/3839** (10.6%)
+- `win_rate` filled: **265/3839** (6.9%)
+- `realized_pnl*` filled: **408/3839** (10.6%)
 - `n_trades*` filled: **261/3839**
 - `*_7d` WR filled: **0/3839** (0.0%) ← GMGN 7d 未充足なら lifetime で判定
 - `n_trades_7d` filled: **0/3839**
