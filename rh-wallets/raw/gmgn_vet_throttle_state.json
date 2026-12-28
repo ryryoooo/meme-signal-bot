@@ -21,11 +21,11 @@
     "0xa053641c649d93b51ce88eafec998ffb9f534f0b": "2026-11-04T01:34:01.999635+00:00"
   },
   "fail": {},
-  "last_rate_limit_at": "2026-12-26T22:15:31.933392+00:00",
-  "last_run_at": "2026-12-27T19:58:00.161728+00:00",
-  "last_calls": 5,
-  "last_vetted": 5,
-  "last_err": null,
+  "last_rate_limit_at": "2026-12-28T01:29:04.367234+00:00",
+  "last_run_at": "2026-12-28T01:29:04.399137+00:00",
+  "last_calls": 1,
+  "last_vetted": 0,
+  "last_err": "rate_limited",
   "last_period": "30d",
   "last_wr_gained": 0
 }
