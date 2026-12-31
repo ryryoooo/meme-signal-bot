@@ -1,21 +1,21 @@
 # Scout TG trunc resolve summary
 
-- Updated (UTC): 2026-12-28T09:01:47.176262+00:00
-- Unique pairs: **3438/3758** (91.5%)
-- Trunc rows still unresolved: **626**
-- Methods: pair_cache=0 token_scoped=0 multi_union=0 mega=0 global=0 two_hit=0
-- Blockscout: tokens_fetched=2 nonempty=2 api_fail=0 gmgn_calls=0
-- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=129 multi_match=0 no_match=191
+- Updated (UTC): 2026-12-31T09:00:05.169878+00:00
+- Unique pairs: **3442/3758** (91.6%)
+- Trunc rows still unresolved: **620**
+- Methods: pair_cache=2 token_scoped=1 multi_union=0 mega=1 global=2 two_hit=0
+- Blockscout: tokens_fetched=3 nonempty=3 api_fail=0 gmgn_calls=0
+- Unresolved reasons (unique pairs): no_token_pool=0 api_fail=128 multi_match=0 no_match=188
 
 ## Top unresolved blockers
 
-- `no_match`: 191
-- `api_fail`: 129
+- `no_match`: 188
+- `api_fail`: 128
 
 
 ## Hard ceiling / plateau
 
-- no_match total: **191** (huge_pool≥1000 true-dead≈39, mid<500 still deepenable≈121)
+- no_match total: **188** (huge_pool≥1000 true-dead≈39, mid<500 still deepenable≈117)
 - neighbor_ca hits this run: **0**
 - Cross-pool mega-union miss on all current no_match ⇒ trunc never appears in any cached BS/GT pool.
 - Ceiling: keep chunked BS redeepen for mid pools; huge_pool no_match needs new TG CA association or alternate indexer — do not burn GMGN traders here.
@@ -42,7 +42,7 @@
 - `0x12c5|3470` reason=no_match tokens=2 union=1559 tier=elite
 - `0x12fd|6a34` reason=api_fail tokens=8 union=0 tier=good
 - `0x1343|8a62` reason=no_match tokens=1 union=138 tier=elite
-- `0x1435|b0ae` reason=no_match tokens=2 union=536 tier=good
+- `0x1435|b0ae` reason=no_match tokens=2 union=914 tier=good
 - `0x150c|82a5` reason=no_match tokens=1 union=154 tier=good
 - `0x15b0|5ea4` reason=api_fail tokens=1 union=0 tier=elite
 - `0x161a|48f4` reason=api_fail tokens=2 union=0 tier=good
@@ -53,7 +53,6 @@
 - `0x1a63|5812` reason=no_match tokens=1 union=335 tier=good
 - `0x1aef|ce1a` reason=no_match tokens=1 union=929 tier=elite
 - `0x1b14|8269` reason=no_match tokens=1 union=156 tier=elite
-- `0x1b4c|cb05` reason=no_match tokens=3 union=358 tier=good
 - `0x1b58|b8c0` reason=no_match tokens=1 union=133 tier=good
 - `0x1b7c|647f` reason=api_fail tokens=1 union=0 tier=elite
 - `0x1c63|3bff` reason=api_fail tokens=1 union=0 tier=elite
@@ -62,3 +61,4 @@
 - `0x1d99|0161` reason=no_match tokens=5 union=1613 tier=elite
 - `0x1ec8|4cda` reason=api_fail tokens=1 union=0 tier=good
 - `0x1f28|2771` reason=api_fail tokens=1 union=0 tier=good
+- `0x1f43|c6d9` reason=no_match tokens=1 union=154 tier=good
