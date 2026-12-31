@@ -1,27 +1,27 @@
 # RH Wallet Audit（品質分類）
 
-- Updated: **2026-12-31T06:51:37.341345+00:00** (UTC) / JST+9
-- Watch: `/home/runner/work/meme-signal-bot/meme-signal-bot/rh-wallets/wallets.jsonl` · total **3773**
-- Elapsed: **0.3s** · tagged_rows=0 · RPC=False
+- Updated: **2026-12-31T19:59:07.561213+00:00** (UTC) / JST+9
+- Watch: `/home/runner/work/meme-signal-bot/meme-signal-bot/rh-wallets/wallets.jsonl` · total **3807**
+- Elapsed: **0.3s** · tagged_rows=3499 · RPC=False
 
 ## Counts
 
 | bucket | count | 意味 |
 |---|---:|---|
-| ACTIVE | **338** | 最近取引 or lifetime proxy |
-| INACTIVE | **3435** | 直近証拠なし / 未vet |
+| ACTIVE | **367** | 最近取引 or lifetime proxy |
+| INACTIVE | **3440** | 直近証拠なし / 未vet |
 | QUALITY 優良 | **214** | WR≥0.5 + PnL≥1000 + n≥20 |
-| WEAK | **2** | 低WR / 弱いPnL / ワンショット |
+| WEAK | **1** | 低WR / 弱いPnL / ワンショット |
 
 ## Data coverage（どの指標か明示）
 
-- `win_rate` filled: **265/3773** (7.0%)
-- `realized_pnl*` filled: **342/3773** (9.1%)
-- `n_trades*` filled: **261/3773**
-- `*_7d` WR filled: **0/3773** (0.0%) ← GMGN 7d 未充足なら lifetime で判定
-- `n_trades_7d` filled: **0/3773**
-- `last_active*` filled: **0/3773**
-- activity_metric breakdown: `{"lifetime_proxy": 338, "unvetted_proxy": 3435}`
+- `win_rate` filled: **260/3807** (6.8%)
+- `realized_pnl*` filled: **367/3807** (9.6%)
+- `n_trades*` filled: **260/3807**
+- `*_7d` WR filled: **0/3807** (0.0%) ← GMGN 7d 未充足なら lifetime で判定
+- `n_trades_7d` filled: **0/3807**
+- `last_active*` filled: **0/3807**
+- activity_metric breakdown: `{"lifetime_proxy": 367, "unvetted_proxy": 3440}`
 
 ## Thresholds
 
@@ -44,8 +44,7 @@
 
 ## Top 10 WEAK（prune候補）
 
-1. `0x6078ee8a93697c6d67863fcbff77141d9ab358b2` wr=0.22188449848024316 pnl=-8830 n=3271 reason=low_wr=0.222 n=3271
-2. `0x3a1345bc81e8479438234826f52e885f6817e4ef` wr=0.6 pnl=-13768 n=30 reason=neg_or_zero_pnl=-13768 n=30
+1. `0x6078ee8a93697c6d67863fcbff77141d9ab358b2` wr=0.20652173913043478 pnl=-27642 n=3573 reason=low_wr=0.207 n=3573
 
 ## Action
 
